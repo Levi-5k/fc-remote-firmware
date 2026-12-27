@@ -2,6 +2,23 @@
   "format": 1,
   "releases": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-27",
+      "images": {
+        "bridge": {
+          "file": "releases/1.0.1/bridge-firmware.bin",
+          "id": "e7d59b337b5fbead",
+          "size": 615168
+        },
+        "ground": {
+          "file": "releases/1.0.0/ground-firmware.bin",
+          "id": "929c0366ff0bafb5",
+          "size": 735536
+        }
+      },
+      "notes": "The same firmware sources as 1.0.0. The bridge was built again; the ground unit keeps the image of 1.0.0."
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-27",
       "images": {
