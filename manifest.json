@@ -2,6 +2,23 @@
   "format": 1,
   "releases": [
     {
+      "version": "1.1.0",
+      "date": "2026-12-27",
+      "images": {
+        "bridge": {
+          "file": "releases/1.1.0/bridge-firmware.bin",
+          "id": "5fa560ef0bc1d034",
+          "size": 617440
+        },
+        "ground": {
+          "file": "releases/1.1.0/ground-firmware.bin",
+          "id": "434b7cc911d3653d",
+          "size": 738992
+        }
+      },
+      "notes": "Throw launch from the ground unit's button: hold it 2 s to arm for a throw, hold 1 s to cancel or to land. The ground unit sends the order by radio and the bridge passes it to the flight controller. It needs the flight controller fork with nav_mc_throw_launch and nav_mc_throw_remote on; without that the button only changes pages. Not yet tried on the units or in the air."
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-27",
       "images": {
