@@ -1,4 +1,22 @@
 {
   "format": 1,
-  "releases": []
+  "releases": [
+    {
+      "version": "1",
+      "date": "2026-12-27",
+      "images": {
+        "bridge": {
+          "file": "releases/1/bridge-firmware.bin",
+          "id": "f499a451995cc9e2",
+          "size": 615168
+        },
+        "ground": {
+          "file": "releases/1/ground-firmware.bin",
+          "id": "929c0366ff0bafb5",
+          "size": 735536
+        }
+      },
+      "notes": "First release. Firmware updates over Bluetooth for the bridge and the ground unit; adjustable LoRa transmit power and a health report on the bridge."
+    }
+  ]
 }
