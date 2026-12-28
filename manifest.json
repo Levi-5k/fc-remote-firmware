@@ -2,6 +2,23 @@
   "format": 1,
   "releases": [
     {
+      "version": "1.2.0",
+      "date": "2026-12-28",
+      "images": {
+        "bridge": {
+          "file": "releases/1.2.0/bridge-firmware.bin",
+          "id": "f0603cc230d20cfb",
+          "size": 652144
+        },
+        "ground": {
+          "file": "releases/1.2.0/ground-firmware.bin",
+          "id": "18b31ad7209e5e70",
+          "size": 740400
+        }
+      },
+      "notes": "A buzzer on the bridge. Wired to a free pin of the bridge, it can repeat the flight controller's beeps (the controller's beeper pad wired to a second pin), sound an alarm when the flight controller stops answering, and sound on request: Find Aircraft in the app, or holding the ground unit's button 1 s on its new Find page (HOLD TO BEEP). It keeps quiet while the phone is close. The bridge can also save power after a set time disarmed with no phone connected. All of it is off until it is turned on under Beeper in the app's settings, where the pins are chosen; that needs an app build that has the Beeper section. Tried on the units: the settings, updating, the radio link and power saving. Not yet tried: any sound (no buzzer was wired), the alarm, and the find from the ground unit."
+    },
+    {
       "version": "1.1.0",
       "date": "2026-12-27",
       "images": {
