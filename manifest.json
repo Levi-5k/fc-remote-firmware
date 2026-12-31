@@ -2,6 +2,23 @@
   "format": 1,
   "releases": [
     {
+      "version": "1.3.0",
+      "date": "2026-12-31",
+      "images": {
+        "bridge": {
+          "file": "releases/1.3.0/bridge-firmware.bin",
+          "id": "e4aee11175eb640f",
+          "size": 672768
+        },
+        "ground": {
+          "file": "releases/1.3.0/ground-firmware.bin",
+          "id": "2014635abbd1cda6",
+          "size": 763376
+        }
+      },
+      "notes": "Both units, new since 1.2.0:\n- The ground unit reads its own GPS: its Find page shows the distance and direction to the aircraft.\n- More of the flight controller's values come over the radio: current, capacity used and left, distance and direction home, climb rate, RC link quality, what blocks arming, and how a throw launch or a find stands.\n- Orders from the phone through the ground unit: find, land, return home, cancel a throw, start a mission, skip to a waypoint, and pause, resume, continue or restart a mission. None of them arms.\n- A mission can be sent, and changed, while it is flown. This and the mission orders need the flight controller fork.\n- Bridge: its own requests to the flight controller wait for a gap between the phone's and stay out of the CLI.\nTried on the units, on the bench and disarmed, with builds of these same sources: the radio link, the ground unit's GPS, the extra values reaching the phone, updating over Bluetooth. Not yet tried: any order, mission changes, anything armed or in flight. One bridge restarted with its LoRa power at 14 and 17 dBm and ran steadily at 10 dBm."
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-28",
       "images": {
